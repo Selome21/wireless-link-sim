@@ -8,7 +8,7 @@ Step 1 (BPSK over AWGN): complete.
 ## Run
     pip install -r requirements.txt
     python -m pytest
-
+    python spread.py is a route practice code.
 ## Roadmap
 1. BPSK over AWGN, checked against theory
 2. Rayleigh fading and a BER plot
