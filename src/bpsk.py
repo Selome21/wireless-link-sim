@@ -9,7 +9,7 @@ def modulate(bits: np.ndarray) -> np.ndarray:
 
 def add_awgn(symbols: np.ndarray, ebn0_db: float, rng: np.random.Generator) -> np.ndarray:
     """Add real Gaussian noise. With Eb = 1, noise variance = 1 / (2 * Eb/N0), Eb/N0 linear."""
-    ebn0 = 10 ** (ebn0_db / 10)
+    ebn0 = 10 ** (ebn0_db / 10) #snr in linear scale
     variance = 1 / (2 * ebn0)
     noise = rng.normal(0, np.sqrt(variance), symbols.shape)
     return symbols + noise
