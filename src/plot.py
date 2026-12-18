@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 
 from src.bpsk import bit_error_rate
 
-ebno_db_range = range(0, 11)
+ebno_db_range = range(0, 11) 
 #one BER for each value
 ber_values = [bit_error_rate(ebno_db, n_bits=1_000_000) for ebno_db in ebno_db_range]
 #textbook theory
